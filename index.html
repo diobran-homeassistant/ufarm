@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>U Farm ผักสลัดไฮโดรโปนิกส์ ส่งร้านอาหาร | ราคาวันนี้</title>
+<meta name="description" content="ผักสลัดไฮโดรโปนิกส์จากฟาร์ม ดอนเจดีย์ สุพรรณบุรี ส่งร้านอาหารนนทบุรี–สุพรรณบุรีวันเว้นวัน พร้อมผักไทยราคาวันนี้">
+<meta property="og:title" content="U Farm — ผักสลัดส่งร้านอาหาร ราคาวันนี้">
+<meta property="og:description" content="กรีนโอ๊ค คอส ฟิลเลย์ จากฟาร์มไฮโดรโปนิกส์ ส่งวันเว้นวัน นนทบุรี–สุพรรณบุรี">
+<meta property="og:image" content="img/salad.jpg">
+<meta name="theme-color" content="#1f5f3a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@500;600;700&family=Sarabun:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--g:#1f5f3a;--g2:#2f7d4f;--lime:#b7d96a;--cream:#f6f3e9;--ink:#1d2a21;--mut:#5b6b60;--line:#e2ddcc;--card:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Sarabun,system-ui,sans-serif;color:var(--ink);background:var(--cream);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;padding-bottom:84px}
+h1,h2,h3,.brand,.btn,.price{font-family:Prompt,Sarabun,sans-serif}
+a{color:inherit}
+.wrap{max-width:720px;margin:0 auto;padding:0 18px}
+header.top{position:sticky;top:0;z-index:5;background:rgba(246,243,233,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:56px}
+.brand{font-weight:700;font-size:20px;color:var(--g);letter-spacing:.2px;text-decoration:none}
+.brand span{color:var(--g2);font-weight:500;font-size:14px;margin-left:6px}
+nav a{font-size:15px;text-decoration:none;color:var(--mut);margin-left:14px}
+.hero{position:relative;color:#fff;overflow:hidden}
+.hero img{width:100%;height:360px;object-fit:cover;display:block;filter:saturate(1.05)}
+.hero .ov{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,30,18,.05) 0%,rgba(10,30,18,.78) 85%)}
+.hero .txt{position:absolute;left:0;right:0;bottom:0}
+.hero .txt .wrap{padding-bottom:22px}
+.tag{display:inline-block;background:var(--lime);color:#1d3a12;font-weight:600;font-size:13px;padding:3px 10px;border-radius:99px;font-family:Prompt}
+.hero h1{font-size:30px;line-height:1.25;margin:10px 0 6px}
+.hero p{margin:0;opacity:.92}
+section{padding:28px 0 6px}
+h2{font-size:22px;margin:0 0 4px;color:var(--g)}
+.sub{color:var(--mut);margin:0 0 14px;font-size:15px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+.tiers{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:12px}
+.tier{background:#f1f6e8;border-radius:12px;padding:10px 6px;text-align:center}
+.tier b{display:block;font-family:Prompt;font-size:22px;color:var(--g)}
+.tier small{color:var(--mut);font-size:13px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.pill{border:1px solid var(--line);border-radius:99px;padding:4px 12px;font-size:15px;background:#fff}
+.pill.on{border-color:var(--g2);background:#eaf4e4}
+.list{margin:0;padding:0;list-style:none}
+.row{display:flex;align-items:center;gap:10px;padding:12px 0;border-bottom:1px dashed var(--line)}
+.row:last-child{border-bottom:0}
+.row .nm{flex:1;font-weight:600}
+.row .nm small{display:block;font-weight:400;color:var(--mut);font-size:13px}
+.price{font-weight:600;color:var(--g);white-space:nowrap}
+.qty{display:flex;align-items:center;gap:6px}
+.qty button{width:34px;height:34px;border-radius:10px;border:1px solid var(--line);background:#fff;font-size:20px;line-height:1;color:var(--g);cursor:pointer}
+.qty input{width:44px;text-align:center;border:0;font-family:Prompt;font-size:16px;background:transparent}
+.stamp{font-size:13px;color:var(--mut);margin-top:10px}
+.empty{color:var(--mut);text-align:center;padding:14px 0}
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.feat div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px}
+.feat b{display:block;font-family:Prompt;color:var(--g)}
+.feat span{font-size:14px;color:var(--mut)}
+.farm{display:grid;grid-template-columns:1fr;gap:12px}
+.farm img{width:100%;border-radius:16px;display:block;aspect-ratio:16/10;object-fit:cover}
+.home{background:#fff8ef;border:1px solid #f0dcc4}
+.home a.cta2{display:inline-block;margin-top:8px;color:#b4572f;font-weight:600;font-family:Prompt;text-decoration:none}
+.steps{counter-reset:s;list-style:none;margin:0;padding:0}
+.steps li{counter-increment:s;padding:6px 0 6px 38px;position:relative}
+.steps li:before{content:counter(s);position:absolute;left:0;top:6px;width:26px;height:26px;border-radius:50%;background:var(--g);color:#fff;font-family:Prompt;font-size:14px;display:grid;place-items:center}
+footer{padding:26px 0 10px;color:var(--mut);font-size:14px}
+footer a{color:var(--g)}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:9;background:#fff;border-top:1px solid var(--line);box-shadow:0 -6px 18px rgba(0,0,0,.06)}
+.bar .wrap{display:flex;gap:8px;padding-top:10px;padding-bottom:calc(10px + env(safe-area-inset-bottom))}
+.btn{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;height:48px;border-radius:12px;border:0;font-size:16px;font-weight:600;text-decoration:none;cursor:pointer}
+.btn.ms{background:#0a7cff;color:#fff}
+.btn.ln{background:#06c755;color:#fff}
+.cnt{background:#fff;color:var(--g);border-radius:99px;font-size:12px;padding:1px 7px;margin-left:2px}
+.toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;border-radius:10px;font-size:15px;opacity:0;transition:.25s;pointer-events:none;width:max-content;max-width:90vw;text-align:center}
+.toast.show{opacity:1}
+@media(min-width:640px){.hero img{height:420px}.hero h1{font-size:38px}.farm{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#">U Farm<span>ไฮโดรโปนิกส์</span></a>
+  <nav><a href="#today">ราคาวันนี้</a><a href="pairmeaw.html">เบเกอรี่</a></nav>
+</div></header>
+
+<div class="hero">
+  <img src="img/salad.jpg" alt="ผักสลัดกรีนโอ๊คในโรงเรือน U Farm">
+  <div class="ov"></div>
+  <div class="txt"><div class="wrap">
+    <span class="tag">ส่งร้านอาหาร · วันเว้นวัน</span>
+    <h1>ผักสลัดไฮโดรโปนิกส์<br>ตัดสดจากฟาร์มถึงร้าน</h1>
+    <p>ดอนเจดีย์ สุพรรณบุรี · ส่งนนทบุรีและสุพรรณบุรี</p>
+  </div></div>
+</div>
+
+<main class="wrap">
+  <section id="salad">
+    <h2>ผักสลัด ราคาส่งตามน้ำหนัก</h2>
+    <p class="sub">กรีนโอ๊ค · คอส · ฟิลเลย์ คละได้ ยิ่งสั่งมากยิ่งถูก</p>
+    <div class="card">
+      <div class="tiers">
+        <div class="tier"><small>1–3 กก.</small><b>160</b><small>บาท/กก.</small></div>
+        <div class="tier"><small>4–6 กก.</small><b>120</b><small>บาท/กก.</small></div>
+        <div class="tier"><small>7–12 กก.</small><b>110</b><small>บาท/กก.</small></div>
+        <div class="tier"><small>เกิน 12 กก.</small><b>100</b><small>บาท/กก.</small></div>
+      </div>
+      <ul class="list" id="saladList" style="margin-top:8px"></ul>
+    </div>
+  </section>
+
+  <section id="today">
+    <h2>ผักไทย ราคาวันนี้</h2>
+    <p class="sub">ราคาอิงตลาดสี่มุมเมือง เปลี่ยนทุกวัน</p>
+    <div class="card">
+      <ul class="list" id="thaiList"><li class="empty">กำลังโหลดรายการวันนี้…</li></ul>
+      <div class="stamp" id="stamp"></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>ทำไมร้านอาหารเลือก U Farm</h2>
+    <div class="feat" style="margin-top:12px">
+      <div><b>ปลูกเองกว่า 10 ปี</b><span>ระบบไฮโดรโปนิกส์ คุมปุ๋ยและน้ำทุกวัน</span></div>
+      <div><b>ตัดแล้วส่งเลย</b><span>ไม่ผ่านแผงตลาด ใบสดกรอบถึงร้าน</span></div>
+      <div><b>ส่งวันเว้นวัน</b><span>นนทบุรี · สุพรรณบุรี ส่งถึงร้าน</span></div>
+      <div><b>ราคาชัดเจน</b><span>ผักสลัดราคาตามน้ำหนัก ผักไทยอิงตลาดรายวัน</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>สั่งยังไง</h2>
+    <div class="card">
+      <ol class="steps">
+        <li>เลือกจำนวน (กก.) ในรายการด้านบน</li>
+        <li>กดปุ่ม LINE หรือ Messenger ด้านล่าง รายการจะติดไปให้</li>
+        <li>แจ้งชื่อร้านและที่อยู่ เราตอบยืนยันวันส่งและยอดเงิน</li>
+      </ol>
+    </div>
+  </section>
+
+  <section>
+    <h2>ฟาร์มของเรา</h2>
+    <p class="sub">โต๊ะปลูกผักสลัดที่ ดอนเจดีย์ สุพรรณบุรี</p>
+    <div class="farm">
+      <img src="img/farm.jpg" alt="โต๊ะปลูกผักสลัด U Farm" loading="lazy">
+      <div class="card home">
+        <h3 style="margin:0 0 4px;font-family:Prompt">บ้านในนนทบุรี สั่งได้เหมือนกัน</h3>
+        <p style="margin:0">ผักสลัด ไข่ไก่จากฟาร์ม และขนมจาก Pairmeaw Bake ส่งถึงบ้านในโซนรัตนาธิเบศร์ ไทรม้า แคราย และกระทรวงพาณิชย์</p>
+        <a class="cta2" href="pairmeaw.html">ดูเมนูขนม Pairmeaw Bake →</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div><b style="font-family:Prompt;color:var(--g)">U Farm</b> · ดอนเจดีย์ สุพรรณบุรี</div>
+    <div><a href="https://maps.app.goo.gl/spkAajynvVACoaw58" target="_blank" rel="noopener">แผนที่และเบอร์โทร</a> ·
+      <a href="https://www.facebook.com/ufarm.hydroponic" target="_blank" rel="noopener">Facebook</a> ·
+      <a href="https://www.tiktok.com/@ufarm.vegetable" target="_blank" rel="noopener">TikTok</a></div>
+  </footer>
+</main>
+
+<div class="bar"><div class="wrap">
+  <button class="btn ln" id="btnLine">สั่งทาง LINE <span class="cnt" id="c1" hidden></span></button>
+  <button class="btn ms" id="btnMs">Messenger <span class="cnt" id="c2" hidden></span></button>
+</div></div>
+<div class="toast" id="toast"></div>
+
+<script>
+// ===== ตั้งค่า =====
+const API_URL = 'API_URL_HERE'; // URL ของ Apps Script "Ufarm Landing API" (/exec)
+const LINE_ID = '@ufarm';
+const FB_PAGE = 'ufarm.hydroponic';
+const SALADS = [
+  {id:'greenoak', name:'กรีนโอ๊ค'},
+  {id:'cos', name:'คอส'},
+  {id:'frillice', name:'ฟิลเลย์'}
+];
+const TIERS = [[3,160],[6,120],[12,110],[Infinity,100]];
+// ==================
+
+const cart = {}; // id -> {name, kg, price|null, salad}
+const $ = s => document.querySelector(s);
+
+function saladPrice(kg){ for (const [max,p] of TIERS) if (kg <= max) return p; }
+
+function qtyEl(item){
+  const wrap = document.createElement('div'); wrap.className = 'qty';
+  wrap.innerHTML = '<button aria-label="ลด">−</button><input inputmode="decimal" value="0" aria-label="กิโลกรัม"><button aria-label="เพิ่ม">+</button>';
+  const [minus, input, plus] = wrap.children;
+  const set = v => {
+    v = Math.max(0, Math.round(v * 2) / 2); input.value = v;
+    if (v > 0) cart[item.id] = {name:item.name, kg:v, price:item.price ?? null, salad:!!item.salad};
+    else delete cart[item.id];
+    updateCount();
+  };
+  minus.onclick = () => set((+input.value || 0) - 1);
+  plus.onclick = () => set((+input.value || 0) + 1);
+  input.onchange = () => set(+input.value || 0);
+  return wrap;
+}
+
+function row(item, priceText, note){
+  const li = document.createElement('li'); li.className = 'row';
+  li.innerHTML = `<div class="nm">${item.name}${note ? `<small>${note}</small>` : ''}</div><div class="price">${priceText}</div>`;
+  li.appendChild(qtyEl(item));
+  return li;
+}
+
+function renderSalads(){
+  const ul = $('#saladList');
+  SALADS.forEach(s => ul.appendChild(row({...s, salad:true}, '', 'ราคาตามน้ำหนักรวม')));
+}
+
+function thaiDate(ymd){
+  if (!ymd) return '';
+  const [y,m,d] = ymd.split('-').map(Number);
+  const mon = ['ม.ค.','ก.พ.','มี.ค.','เม.ย.','พ.ค.','มิ.ย.','ก.ค.','ส.ค.','ก.ย.','ต.ค.','พ.ย.','ธ.ค.'][m-1];
+  return `${d} ${mon} ${y + 543}`;
+}
+
+async function loadToday(){
+  const ul = $('#thaiList');
+  if (!API_URL || API_URL.indexOf('http') !== 0) { ul.innerHTML = '<li class="empty">ทักแชทเพื่อขอรายการผักไทยวันนี้</li>'; return; }
+  try {
+    const r = await fetch(API_URL, {cache:'no-store'});
+    const data = await r.json();
+    const thai = (data.items || []).filter(i => i.type === 'thai');
+    ul.innerHTML = '';
+    if (!thai.length) ul.innerHTML = '<li class="empty">วันนี้ยังไม่ได้อัปเดตรายการ ทักแชทถามได้เลย</li>';
+    thai.forEach(i => ul.appendChild(row(i, i.price ? `${i.price} ฿/กก.` : 'สอบถาม')));
+    $('#stamp').textContent = data.date ? `อัปเดตราคา ${thaiDate(data.date)} · ราคาอาจเปลี่ยนตามตลาด ยืนยันอีกครั้งตอนสั่ง` : '';
+  } catch (e) {
+    ul.innerHTML = '<li class="empty">โหลดราคาไม่สำเร็จ ทักแชทถามรายการวันนี้ได้เลย</li>';
+  }
+}
+
+function orderText(){
+  const items = Object.values(cart);
+  if (!items.length) return 'สวัสดีครับ สนใจผักจาก U Farm ขอรายการและราคาวันนี้ครับ';
+  const saladKg = items.filter(i => i.salad).reduce((a,i) => a + i.kg, 0);
+  const sp = saladKg ? saladPrice(saladKg) : 0;
+  let total = 0, unknown = false;
+  const lines = items.map(i => {
+    const p = i.salad ? sp : i.price;
+    if (p) total += p * i.kg; else unknown = true;
+    return `- ${i.name} ${i.kg} กก.${p ? ` × ${p} = ${Math.round(p*i.kg)} บาท` : ''}`;
+  });
+  return `สั่งผัก U Farm\n${lines.join('\n')}\nรวมประมาณ ${Math.round(total).toLocaleString()} บาท${unknown ? ' (บางรายการรอยืนยันราคา)' : ''}\nชื่อร้าน/ที่อยู่: `;
+}
+
+function updateCount(){
+  const n = Object.keys(cart).length;
+  ['#c1','#c2'].forEach(s => { const el = $(s); el.hidden = !n; el.textContent = n; });
+}
+
+function toast(msg){ const t = $('#toast'); t.textContent = msg; t.classList.add('show'); setTimeout(() => t.classList.remove('show'), 2600); }
+
+$('#btnLine').onclick = () => {
+  location.href = `https://line.me/R/oaMessage/${encodeURIComponent(LINE_ID)}/?${encodeURIComponent(orderText())}`;
+};
+$('#btnMs').onclick = async () => {
+  const txt = orderText();
+  try { await navigator.clipboard.writeText(txt); toast('คัดลอกรายการแล้ว วางในแชทได้เลย'); } catch (e) {}
+  setTimeout(() => { location.href = `https://m.me/${FB_PAGE}`; }, 600);
+};
+
+renderSalads();
+loadToday();
+</script>
+</body>
+</html>
